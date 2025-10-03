@@ -1,0 +1,136 @@
+/* General */
+body{
+    font-family: Arial, Helvetica, sans-serif;     /*fuente de toda la pagina*/
+    margin: 0%; /*margenes*/
+    padding: 0; /*quitar relleno*/
+    background-color: slategrey; /*color de fondo gral*/
+    color: rgb(0, 0, 0); /*color del texto*/
+}
+
+/*Encabezado*/
+header{
+    text-align: center; /*centrar el texto*/
+    background-color: rgb(11, 62, 85);
+    color: rgb(255, 255, 255);
+    padding: 20px 0;
+font-size: 28px; /*tamaño del texto*/
+text-shadow: 2px 2px 5px #000000; /*sombra del texto para dar relieve*/
+}
+
+/*Menu de navegacion*/
+nav{
+    display: flex; /*organizar el contenido*/
+    justify-content: space-between; /*espacia los elementos*/
+    align-items: center; /*alinea verticalmente*/
+    background-color: rgb(111, 115, 119);
+    padding: 10px;
+}
+nav ul{
+    list-style: none; /*quitar viñetas*/
+    margin: 0;
+    padding: 0;
+    display:flex;
+    gap: 20px; /*cada elemento se muestra en una linea*/
+}
+
+nav ul li{
+    display: inline; /*cada elemento se muestra en una linea*/
+}
+
+nav ul li a{
+    text-decoration: none; /*quitar el subrayado*/
+    color: #ffffff;
+    font-weight: bold; /*texto en negritas*/
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: rgb(255, 255, 255); /*cambie de color al pasar al cursor*/
+}
+
+nav form{
+    display: flex;
+    gap: 5 px;
+}
+
+nav input[type="search"]{
+    padding: 5px;
+    border: none; /*borde none es sin bordes*/
+    border-radius: 5px; /*borde redondeado*/
+}
+
+nav input[type="submit"]{
+    background-color: #000000;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    cursor: pointer; /*cambiar curso al pasar*/
+}
+
+nav input[type="submit"]:hover{
+    background-color: #ccb8b8;
+}
+
+/*contenido principal*/
+main{
+    display: flex;
+    margin: 20px;
+    gap: 20px;
+}
+
+article{
+    flex: 3; /*ocupa tres veces el espacio*/
+    background-color: #ffffff;
+    padding: 20px;
+    border: 1px solid #cccc; /*borde gris claro*/
+    border-radius: 8px; /*borde redondeado*/
+}
+
+article h2 {
+    text-align: center;
+    font-size: 24px;
+    color: #000000;
+}
+
+article h3 {
+color: rgb(26, 26, 29);
+margin-top: 15px; /*espacio de arriba*/    
+}
+
+/*barra lateral "RELACIONADO"*/
+aside{
+    flex: 1;
+    background-color: #407ea1;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+aside h2 {
+    color: #000000;
+}
+
+aside ul {
+    list-style: disc; /*viñetas circulares*/
+    padding-left: 20px;
+}
+
+aside ul li a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+aside ul li a:hover {
+    color: rgb(255, 255, 255);
+}
+
+/*pie de pagina*/
+footer{
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
